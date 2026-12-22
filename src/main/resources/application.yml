@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  ai:
+    anthropic:
+      api-key: ${LLM_API_KEY}
+      chat:
+        model: claude-haiku-4-5
+#    mcp:
+#      client:
+#        streamable-http:
+#          connections:
+#            date-time:
+#              url: http://localhost:8081
+#              endpoint: /mcp
